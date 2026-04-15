@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #0a2540;
+            color: white;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-size: 20px;
+        }
+
+        header nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            align-items: center;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .btn {
+            background: #00bcd4;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to right, #0a2540, #1e3c72);
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 50px;
+            text-align: center;
+        }
+
+        .about, .services {
+            background: #f4f4f4;
+        }
+
+        /* Cards */
+        .services .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* CTA */
+        .cta {
+            background: #00bcd4;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a2540;
+            color: white;
+            padding: 40px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        footer div {
+            margin: 10px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+                padding: 20px;
+            }
+
+            header nav {
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2em;
+            }
+
+            section {
+                padding: 40px 20px;
+            }
+
+            .services .card-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 90%;
+            }
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Digital Marketing</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+            <a href="#" class="btn">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div>
+            <h1>Build Something Amazing</h1>
+            <p>We help businesses grow with modern design, powerful technology, and smart strategies.</p>
+            <a href="#" class="btn">Start Your Project</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+        <h2>About Us</h2>
+        <p>
+            We are a team of designers and developers passionate about creating beautiful and functional websites.
+            Our mission is to help businesses stand out and succeed online.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <h2>What We Do</h2>
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Modern and user-friendly designs tailored to your needs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Development</h3>
+                <p>Fast, secure, and scalable web solutions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Marketing</h3>
+                <p>Strategies that drive traffic and boost conversions.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Ready to Grow Your Business?</h2>
+        <p>Let’s work together to turn your ideas into reality.</p>
+        <a href="#" class="btn">Contact Us Today</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <h3>Digital Marketing</h3>
+            <p>Building digital excellence.</p>
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+            <p>Home</p>
+            <p>About</p>
+            <p>Services</p>
+            <p>Contact</p>
+        </div>
+
+        <div>
+            <h4>Contact</h4>
+            <p>Email: minhaal.72279@gmail.com</p>
+            <p>Phone: +92 319 2345619</p>
+        </div>
+
+        <div>
+            <h4>Follow Us</h4>
+            <p>Facebook</p>
+            <p>Instagram</p>
+            <p>LinkedIn</p>
+        </div>
+    </footer>
+
+</body>
+</html>
